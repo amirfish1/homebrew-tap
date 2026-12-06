@@ -1,8 +1,8 @@
 class Ccc < Formula
   desc "Coding agents on call for your product; real decisions reach you by message"
   homepage "https://github.com/amirfish1/claude-command-center"
-  url "https://github.com/amirfish1/claude-command-center/archive/refs/tags/v7.3.0.tar.gz"
-  sha256 "4fc109d97abfffdc6e5747b608e8f93725a9c20cac6e25316420dcf456954848"
+  url "https://github.com/amirfish1/claude-command-center/archive/refs/tags/v7.4.0.tar.gz"
+  sha256 "2e8bb9e553a0c68ad18db52c5c7ce864d8a5cd1fd69506c568ae27051a1a8f3e"
   license "MIT"
   head "https://github.com/amirfish1/claude-command-center.git", branch: "main"
 
