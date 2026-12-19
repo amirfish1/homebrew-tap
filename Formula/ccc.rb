@@ -1,10 +1,10 @@
 class Ccc < Formula
-  desc "Coding agents on call for your product; real decisions reach you by message"
-  homepage "https://github.com/amirfish1/claude-command-center"
-  url "https://github.com/amirfish1/claude-command-center/archive/refs/tags/v7.7.0.tar.gz"
-  sha256 "773aace857a6a5234774f050a7bee76bfdbc8344b7aa000efb688a823be3cca2"
+  desc "Fast local workspace and on-call workers for Claude Code, Codex, Cursor and more"
+  homepage "https://github.com/amirfish1/ccc"
+  url "https://github.com/amirfish1/ccc/archive/refs/tags/v7.7.0.tar.gz"
+  sha256 "94a74399d3d1e87cee159f71a10f44ca8191412efdfb2bed36a5634add39a3df"
   license "MIT"
-  head "https://github.com/amirfish1/claude-command-center.git", branch: "main"
+  head "https://github.com/amirfish1/ccc.git", branch: "main"
 
   # macOS only. The launchd integration in run.sh (--install-service) is
   # Darwin-specific; the dashboard works on Linux but the service install
