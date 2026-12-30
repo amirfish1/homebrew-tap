@@ -1,8 +1,8 @@
 class Ccc < Formula
   desc "Fast local workspace and on-call workers for Claude Code, Codex, Cursor and more"
   homepage "https://github.com/amirfish1/ccc"
-  url "https://github.com/amirfish1/ccc/archive/refs/tags/v7.11.0.tar.gz"
-  sha256 "cd3f975944cbccceb388de85b2b21939a3c7caeb40f69be913f1ef5408bc195e"
+  url "https://github.com/amirfish1/ccc/archive/refs/tags/v7.12.0.tar.gz"
+  sha256 "482928fca3ced1f39271b255244e07cc1256b136cad972eb766510e882e6b5f8"
   license "MIT"
   head "https://github.com/amirfish1/ccc.git", branch: "main"
 
